@@ -1,0 +1,933 @@
+{
+  "catalogVersion": "2026-11-11",
+  "lastReviewedAt": "2026-11-11",
+  "reviewedBy": "AZ Vendor Scout",
+  "markets": [
+    {
+      "id": "phoenix-pizza-festival",
+      "name": "Phoenix Pizza Festival",
+      "shortName": "Pizza Festival",
+      "city": "Phoenix",
+      "address": "Margaret T. Hance Park (east side), 1202 N 3rd St, Phoenix",
+      "lat": 33.4607,
+      "lng": -112.0694,
+      "pinPrecision": "place",
+      "when": "Sat Nov 14, 11am–6pm, and Sun Nov 15, 11am–4pm",
+      "season": "Nov 14–15, 2026",
+      "setting": null,
+      "boothFee": "10x10 $500, 10x20 $750 for both days. Power $150.",
+      "applicationFee": null,
+      "deadline": "Oct 31, 2026, 12:00 am (GMT-06:00) Mountain Time. That is 11:00pm Oct 30 in Arizona.",
+      "status": "Deadline was published as Oct 31, 2026",
+      "requirements": [
+        "Categories include packaged non-perishable food. No beverage sales or sampling.",
+        "Organizer states a $1M liability policy naming PHX Fest, LLC.",
+        "Organizer states a City of Phoenix TPT."
+      ],
+      "confirmationNotes": [
+        "Only packaged non-perishable food is a listed category. Whether a cottage baker qualifies is a question for the organizer."
+      ],
+      "verification": "verified",
+      "website": "https://www.eventeny.com/events/vendor/?id=47454",
+      "lastReviewedAt": "2026-10-21"
+    },
+    {
+      "id": "sweet-to-the-soul",
+      "name": "Sweet to the Soul Fall Market",
+      "shortName": "Sweet to the Soul",
+      "city": "Peoria",
+      "address": "Peoria Sports Complex, Peoria",
+      "lat": 33.629,
+      "lng": -112.237,
+      "pinPrecision": "city",
+      "when": "Sat Nov 14. The page lists both 9am–2pm and 9am–3pm.",
+      "season": "Nov 14, 2026",
+      "setting": null,
+      "boothFee": "10x10 $95 or $110. Both 10x20 sizes were listed as sold out. Optional swag bag $20.",
+      "applicationFee": null,
+      "deadline": "Oct 31, 11:59pm Arizona time",
+      "status": "Deadline was published as Oct 31, 2026",
+      "requirements": [
+        "Organizer states the fee is non-refundable.",
+        "Organizer states Peoria on TPT.",
+        "Organizer states weekly social posts from October.",
+        "The form asks edible-item sellers for a food permit type and number. What applies to a product is a question for the organizer and Maricopa County."
+      ],
+      "confirmationNotes": [
+        "Confirm the end time with the organizer. The header says 9am–2pm and the description says 9am–3pm."
+      ],
+      "verification": "confirm",
+      "website": "https://www.eventeny.com/events/vendor/?id=47514",
+      "lastReviewedAt": "2026-10-21"
+    },
+    {
+      "id": "merchantile-grateful-gathering",
+      "name": "Merchantile Market",
+      "shortName": "Merchantile",
+      "city": "Scottsdale",
+      "address": "Scottsdale Civic Center, 3939 N Drinkwater Blvd, Scottsdale",
+      "lat": 33.4942,
+      "lng": -111.9258,
+      "pinPrecision": "place",
+      "when": "Sat Nov 21, 10am–5pm",
+      "season": "Nov 21, 2026",
+      "setting": null,
+      "boothFee": "10x10 $300. Optional booth-selection fee $50–$150. 6x4 was listed as sold out.",
+      "applicationFee": "$10",
+      "deadline": "Oct 31, 11:59pm Arizona time",
+      "status": "Sold out in all categories, per the organizer's vendors page on Nov 11.",
+      "requirements": [
+        "Baked goods is a listed category.",
+        "The application waitlists dogs and pets, jewelry, and pottery and ceramics.",
+        "Organizer states Scottsdale on TPT.",
+        "Organizer states 40 lb per canopy leg."
+      ],
+      "confirmationNotes": [],
+      "verification": "confirm",
+      "website": "https://www.eventeny.com/events/vendor/?id=49119",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "queer-holiday-market",
+      "name": "4th Annual Queer Holiday Market",
+      "shortName": "Queer Holiday Market",
+      "city": "Phoenix",
+      "address": "Chateau Luxe, 1175 E Lone Cactus Dr, Phoenix 85024",
+      "lat": 33.674,
+      "lng": -112.05,
+      "pinPrecision": "city",
+      "when": "Sun Nov 22, 10am–4pm",
+      "season": "Nov 22, 2026",
+      "setting": null,
+      "boothFee": "Retailer or artist: 8x8 $250, 10x10 $300. Listed member prices: $50 and $75. Electricity $25.",
+      "applicationFee": null,
+      "deadline": "Nov 1, 2026. One listing says 11pm.",
+      "status": "Vendor applications closed Nov 1.",
+      "requirements": [
+        "Organizer states vendors must register for a free Verizon Small Business Digital Ready program.",
+        "Organizer states a partial refund if you cancel 30 or more days out."
+      ],
+      "confirmationNotes": [
+        "Some listing text gives the address as 175 E Lone Cactus Dr. This card uses 1175 E Lone Cactus Dr, from the chamber page. Confirm the door with the organizer."
+      ],
+      "verification": "confirm",
+      "website": "https://www.eventeny.com/events/4th-annual-queer-holiday-market-32265/",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "2nd-sundays-on-mill",
+      "name": "2nd Sundays on Mill",
+      "shortName": "2nd Sundays",
+      "city": "Tempe",
+      "address": "Mill Ave between 3rd St and University, Tempe",
+      "lat": 33.4252,
+      "lng": -111.9396,
+      "pinPrecision": "place",
+      "when": "Second Sundays, 10am–3pm. There is no December date. Next dates: Jan 10, Feb 14, Apr 11.",
+      "season": "Nov 8, 2026, then Jan 10, Feb 14, and Apr 11, 2027",
+      "setting": null,
+      "boothFee": null,
+      "applicationFee": "$15, non-refundable, on ZAPP",
+      "deadline": null,
+      "status": "No December market. The market vendor application is still listed for the season.",
+      "requirements": [
+        "Arizona-based artists, makers, and small businesses.",
+        "Organizer asks for 4 images, including a booth shot."
+      ],
+      "confirmationNotes": [
+        "Booth fee is not published."
+      ],
+      "verification": "confirm",
+      "website": "https://www.downtowntempe.com/events/be-a-vendor",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "mission-coffee-craft-fair",
+      "name": "Craft Fair at Mission Coffee & Tea",
+      "shortName": "Mission Coffee",
+      "city": "Chandler",
+      "address": "2410 S Gilbert Rd #C7, Chandler",
+      "lat": 33.275,
+      "lng": -111.789,
+      "pinPrecision": "city",
+      "when": "Fri–Sat Nov 20–21, 9am–4pm",
+      "season": "Nov 20–21, 2026",
+      "setting": null,
+      "boothFee": "$50 for a 5 by 2 foot table and a chair, both days",
+      "applicationFee": null,
+      "deadline": null,
+      "status": "Deadline was not published. Spaces left were not published.",
+      "requirements": [
+        "Organizer states no refunds."
+      ],
+      "confirmationNotes": [
+        "Deadline and spaces left are not published. Confirm with the organizer. Refunds: none."
+      ],
+      "verification": "confirm",
+      "website": "https://www.eventbrite.com/e/craft-fair-vendor-application-2026-tickets-1995038579095",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "made-with-love-holiday",
+      "name": "Made With Love Market, Holiday Kick-Off",
+      "shortName": "Made With Love",
+      "city": "Gilbert",
+      "address": "Gilbert Regional Park, Gilbert",
+      "lat": 33.353,
+      "lng": -111.789,
+      "pinPrecision": "city",
+      "when": "Nov 27–28, 9am–2pm",
+      "season": "Nov 27–28, 2026",
+      "setting": null,
+      "boothFee": null,
+      "applicationFee": "$40, non-refundable, for new vendors",
+      "deadline": null,
+      "status": "Applications always open for new vendors. Reviews happen on the 4th Thursday of each month, which is Nov 26 (Thanksgiving) this month. Booth price is shared in the approval email.",
+      "requirements": [
+        "$40 application fee is non-refundable regardless of approval.",
+        "No refunds or date exchanges, no booth sharing, no cannabis products.",
+        "Coffee, lemonade, permanent jewelry, and dirty soda are sold out.",
+        "The organizer says payment is taken only on its own website, and only from approved vendors."
+      ],
+      "confirmationNotes": [
+        "Booth price and space left for Nov 27–28 are not published. With reviews on Nov 26, a new applicant may not hear back in time. Confirm with the organizer."
+      ],
+      "verification": "confirm",
+      "website": "https://www.madewithloveaz.com/apply",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "phoenix-flea-sbs",
+      "name": "Phoenix Flea, Small Business Saturday",
+      "shortName": "Phoenix Flea",
+      "city": "Phoenix",
+      "address": "Heritage Square and Science Park, 113 N 6th St, Phoenix",
+      "lat": 33.4496,
+      "lng": -112.0656,
+      "pinPrecision": "place",
+      "when": "Sat Nov 28, 10am–4pm",
+      "season": "Nov 28, 2026",
+      "setting": null,
+      "boothFee": null,
+      "applicationFee": null,
+      "deadline": null,
+      "status": "The market date is confirmed. On Nov 11, the organizer's homepage no longer showed a vendor application link.",
+      "requirements": [],
+      "confirmationNotes": [
+        "No vendor application, fee, or deadline was visible on the organizer's site on Nov 11. Applications may be closed or full. Confirm with the organizer before planning on it."
+      ],
+      "verification": "confirm",
+      "website": "https://phx-flea.com/",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "market-and-muse",
+      "name": "Market & Muse",
+      "shortName": "Market & Muse",
+      "city": "Mesa",
+      "address": "2055 S Power Rd, Mesa 85209",
+      "lat": 33.379,
+      "lng": -111.686,
+      "pinPrecision": "approximate",
+      "when": "Every Saturday, 9am–2pm",
+      "season": "Weekly",
+      "setting": null,
+      "boothFee": "10x10 $75, 20x10 $100, 3–4 spaces (large truck or trailer) $150, 5–6 spaces (big food truck) $180, per market",
+      "applicationFee": null,
+      "deadline": null,
+      "status": "Monthly applications. December dates open at the end of November.",
+      "requirements": [
+        "Handmade, vintage, antique, or eclectic goods only. No distributors or commercial services.",
+        "No power. Bring your own generator if you need electricity.",
+        "City of Mesa ME code on your Arizona TPT license.",
+        "Organizer states replies in 5–7 business days."
+      ],
+      "confirmationNotes": [
+        "The exact December Saturdays on the form and any holiday closures are not published yet."
+      ],
+      "verification": "verified",
+      "website": "https://www.marketandmusee.com/become-a-vendor",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "get-local-az",
+      "name": "Get Local AZ",
+      "shortName": "Get Local AZ",
+      "city": "Glendale",
+      "address": "Arrowhead: Dream City Church, 21000 N 75th Ave, Glendale",
+      "lat": 33.666,
+      "lng": -112.229,
+      "pinPrecision": "approximate",
+      "when": "Arrowhead every Saturday 9am–1pm (year-round, 9–1 Oct–Apr). Waddell Sundays 9am–1pm, October–April, no market Dec 27. Sun City Festival every other Wednesday 10am–1pm (Nov 25 is a market date). Starpointe every other Wednesday.",
+      "season": "October–April for the Saturday and Sunday markets",
+      "setting": null,
+      "boothFee": "Food: 10% of sales, $10 minimum. Non-food: $50 Saturday or $35 Sunday.",
+      "applicationFee": "$60 season fee after approval",
+      "deadline": null,
+      "status": "A screening form comes first, then a waitlist or approval.",
+      "requirements": [
+        "Organizer states a $25 fee for cancelling within 48 hours.",
+        "Organizer states a city business license for each event city (Arrowhead is Glendale, Sun City Festival is Buckeye).",
+        "No electricity or water unless approved in advance.",
+        "Fees are paid in cash or check in an envelope at each market."
+      ],
+      "confirmationNotes": [
+        "Whether your category has space is not published. Confirm with the organizer.",
+        "December Wednesday dates for Sun City Festival and Starpointe are not published on the organizer's calendar yet.",
+        "Street addresses for Waddell and Starpointe are not on the vendor page, so this pin is only the Arrowhead site."
+      ],
+      "verification": "confirm",
+      "website": "https://getlocalarizonaevents.com/marketvendors/",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "uptown-farmers-market",
+      "name": "Uptown Farmers Market",
+      "shortName": "Uptown",
+      "city": "Phoenix",
+      "address": "5757 N Central Ave, Phoenix",
+      "lat": 33.5094,
+      "lng": -112.0742,
+      "pinPrecision": "place",
+      "when": "Saturdays 8am–1pm and Wednesdays 9am–1pm",
+      "season": "Weekly",
+      "setting": null,
+      "boothFee": null,
+      "applicationFee": null,
+      "deadline": null,
+      "status": "Taking food vendors only, as of Nov 11. Full with long waitlists in jewelry, soap and body products, essential oils, perfumes, and clothing.",
+      "requirements": [
+        "The organizer's page describes how to send the application. Fees were not published."
+      ],
+      "confirmationNotes": [
+        "Fees, wait time, and any holiday closures are not published. Confirm with the organizer."
+      ],
+      "verification": "confirm",
+      "website": "https://www.uptownmarketaz.com/pages/apply-to-be-a-vendor",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "sun-city-farmers-market",
+      "name": "Sun City Farmers Market",
+      "shortName": "Sun City",
+      "city": "Sun City",
+      "address": "16820 N 99th Ave, Sun City",
+      "lat": 33.6365,
+      "lng": -112.274,
+      "pinPrecision": "approximate",
+      "when": "Thursdays 9am–1pm",
+      "season": "Weekly",
+      "setting": null,
+      "boothFee": null,
+      "applicationFee": null,
+      "deadline": null,
+      "status": "The page says vendor space is available for food and local produce, based on market needs. An inquiry form comes before the application.",
+      "requirements": [
+        "Described as direct-producer and juried."
+      ],
+      "confirmationNotes": [],
+      "verification": "verified",
+      "website": "https://www.arizonacommunityfarmersmarkets.com/sun-city-farmers-market",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "gilbert-farmers-market-cgcc",
+      "name": "Gilbert Farmers Market",
+      "shortName": "Gilbert (CGCC)",
+      "city": "Chandler",
+      "address": "2626 E Pecos Rd, Chandler (CGCC campus)",
+      "lat": 33.2938,
+      "lng": -111.7905,
+      "pinPrecision": "approximate",
+      "when": "Saturdays 8am–12pm (October–April). No market Dec 26.",
+      "season": "Year-round; winter hours October–April",
+      "setting": null,
+      "boothFee": "Average 10x10 $75 a market. Food trucks and trailers $125. Growers and entertainment from $30.",
+      "applicationFee": "$105 annual fees when approved",
+      "deadline": null,
+      "status": "Applications go on a potential vendor list. When a space will open is not published.",
+      "requirements": [
+        "Producer-only market.",
+        "Organizer states $1M general liability insurance.",
+        "Organizer states Chandler on TPT.",
+        "The FAQ says a cottage permit is acceptable.",
+        "No power or water. Bring your own tent and tables."
+      ],
+      "confirmationNotes": [
+        "Confirm with the organizer when a space will open."
+      ],
+      "verification": "confirm",
+      "website": "https://www.gilbertmarket.com/faq",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "merry-merchantile",
+      "name": "Merry Merchantile Market",
+      "shortName": "Merry Merchantile",
+      "city": "Scottsdale",
+      "address": "Scottsdale Civic Center, 3939 N Drinkwater Blvd, Scottsdale",
+      "lat": 33.4942,
+      "lng": -111.9258,
+      "pinPrecision": "place",
+      "when": "Dec 12, 10am–5pm, and Dec 13, 10am–4pm",
+      "season": "Dec 12–13, 2026",
+      "setting": "Outdoor, rain or shine",
+      "boothFee": "10x10 $625. 6x4 table space $425 (very limited). Experience vendor 10x10 $775, power for experience vendors $50. Optional booth-selection upgrade $0–$150. All plus tax and fees, non-refundable.",
+      "applicationFee": "$15 plus tax and fees, non-refundable",
+      "deadline": "Nov 30, 12:00am Arizona time (so apply by end of day Nov 29), or earlier if spaces fill",
+      "status": "Open as of Nov 11. Food and beverage and jewelry are sold out for December. Spaces are first paid, first served after approval.",
+      "requirements": [
+        "Both days required. Single-day booths are not offered.",
+        "Unfurnished: bring your own fire-resistant white, cream, or branded 10x10 canopy, 40 lb per leg weights, tables, chairs, and displays.",
+        "No electricity for standard booths.",
+        "City of Scottsdale on your Arizona TPT license.",
+        "The form asks baked-goods sellers for a permit type and a Maricopa permit number. What applies to a product is a question for the organizer and Maricopa County.",
+        "Organizer states a $50 fee for early breakdown and a $50 no-show fee."
+      ],
+      "confirmationNotes": [
+        "Approval does not hold a space. Space is confirmed only when payment goes through, so confirm availability before you count on a spot."
+      ],
+      "verification": "verified",
+      "website": "https://www.eventeny.com/events/vendor/?id=52238",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "mesa-christmas-market",
+      "name": "Mesa Christmas Market",
+      "shortName": "Mesa Christmas Market",
+      "city": "Mesa",
+      "address": "Mesa Drive Park & Ride, 420 E Main St, Mesa 85203",
+      "lat": 33.4152,
+      "lng": -111.8222,
+      "pinPrecision": "place",
+      "when": "Fri–Sun Dec 11–13, 5pm–9:30pm nightly",
+      "season": "Dec 11–13, 2026",
+      "setting": "Outdoor, evenings",
+      "boothFee": "$100 per 10x10 space, per night. Extra space at the same rate if approved.",
+      "applicationFee": null,
+      "deadline": null,
+      "status": "The 2026 application form is still on the organizer's site. Its vendor info page also says all applicants would be notified by Oct 1, so space may be full.",
+      "requirements": [
+        "Arizona TPT license with the City of Mesa ME region code.",
+        "Proof of liability insurance. The COI must reference a waiver of subrogation and list the State of Arizona as additional insured.",
+        "Bring your own 10x10 tent, heater, tables, and decor. The market provides electricity for a heater or lighting.",
+        "Setup 2pm–4:30pm. No early breakdown.",
+        "Refunds only if you cancel by Nov 13, 2026.",
+        "Payment is by invoice after approval. The organizer warns about scammers posing as the market and says to apply only on its website."
+      ],
+      "confirmationNotes": [
+        "Deadline is not published, and the Oct 1 notification date has passed. Ask the organizer whether new applications are still being considered before you plan on it."
+      ],
+      "verification": "confirm",
+      "website": "https://www.themesachristmasmarket.com/vendor-information",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "downtown-phoenix-farmers-market",
+      "name": "Downtown Phoenix Farmers Market",
+      "shortName": "DTPHX Farmers Market",
+      "city": "Phoenix",
+      "address": "Arizona Center, 455 N 3rd St, Phoenix 85004",
+      "lat": 33.4525,
+      "lng": -112.069,
+      "pinPrecision": "place",
+      "when": "Saturdays 8am–1pm (October–April)",
+      "season": "Weekly, year-round",
+      "setting": "Outdoor, shaded",
+      "boothFee": "All vendors pay 10% of sales (5% for growers). Booths are typically 10x10.",
+      "applicationFee": "Membership $180 a year, pro-rated at $10 a month for new vendors",
+      "deadline": "Rolling",
+      "status": "Near capacity. New vendors are added as space opens. Applications are kept on file for six months.",
+      "requirements": [
+        "Not seeking coffee or tea, body care, candles, 3D-printed, or AI-created items.",
+        "TPT license or EIN, and health permits if selling food.",
+        "Food vendors need $1M/$2M general liability insurance naming Community Food Connections as additional insured.",
+        "Bring your own tent, tables, and power."
+      ],
+      "confirmationNotes": [
+        "Holiday closures in late December are not published."
+      ],
+      "verification": "verified",
+      "website": "https://downtownphoenixfarmersmarket.org/merchant-information/merchant-application/",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "fairytale-finds-avengers-christmas",
+      "name": "Fairytale Finds Market: Avengers Christmas",
+      "shortName": "Fairytale Finds",
+      "city": "Glendale",
+      "address": "West Valley Events Complex, 10020 N Ball Park Blvd, Glendale 85305",
+      "lat": 33.5301,
+      "lng": -112.2729,
+      "pinPrecision": "place",
+      "when": "Sat Dec 5",
+      "season": "Dec 5, 2026",
+      "setting": null,
+      "boothFee": "10x10 $250. Double booth $375. Special placement requests $50. Non-refundable.",
+      "applicationFee": "None listed. A $125 non-refundable deposit is due on acceptance and counts toward the booth fee.",
+      "deadline": "Listed as Dec 5, 12:00am Arizona time",
+      "status": "Open on Nov 11.",
+      "requirements": [
+        "Themed market: at least 70% Disney or fairytale-inspired merchandise.",
+        "Food vendors need a themed menu.",
+        "Full-day participation. No early breakdown.",
+        "All fees non-refundable and non-transferable, including for weather."
+      ],
+      "confirmationNotes": [
+        "Hours conflict: the listing says 9am–3pm and the description says 8am–3pm. Confirm with the organizer."
+      ],
+      "verification": "verified",
+      "website": "https://www.eventeny.com/events/vendor/?id=47922",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "svm-indian-market",
+      "name": "S'edav Va'aki Museum Indian Market",
+      "shortName": "SVM Indian Market",
+      "city": "Phoenix",
+      "address": "S'edav Va'aki Museum, 4619 E Washington St, Phoenix 85034",
+      "lat": 33.4479,
+      "lng": -111.9845,
+      "pinPrecision": "place",
+      "when": "Sat–Sun Dec 12–13",
+      "season": "Dec 12–13, 2026",
+      "setting": "Outdoor",
+      "boothFee": "10x10 $275, 10x20 $450 through Dec 8. Late fee from Dec 9: 10x10 $400, 10x20 $575. Booth sharing +$30. Non-refundable, full payment with the application.",
+      "applicationFee": null,
+      "deadline": "Regular fee through Dec 8. Late fees from Dec 9.",
+      "status": "Applications are open with the regular fee through Dec 8.",
+      "requirements": [
+        "Native American artists only. Proof of enrollment in a federal or state recognized tribe is required.",
+        "All work must be the artist's own and handcrafted. No dealers or traders.",
+        "New artists also submit 3 photos of their work, a short bio, and a description of the work.",
+        "Bring your own canopy, chairs, tables, and sandbags. No staking.",
+        "Artists collect and pay their own sales taxes."
+      ],
+      "confirmationNotes": [
+        "Hours conflict on the museum's page: 9am–4pm daily and 8am–3pm Sat–Sun are both listed. Confirm with the organizer."
+      ],
+      "verification": "verified",
+      "website": "https://svmfoundation.org/artist-information/",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "makers-hive-desert-ridge",
+      "name": "The Makers Hive Market at Desert Ridge",
+      "shortName": "Makers Hive",
+      "city": "Phoenix",
+      "address": "Desert Ridge Marketplace, 21001 N Tatum Blvd, Phoenix 85050",
+      "lat": 33.6781,
+      "lng": -111.9711,
+      "pinPrecision": "place",
+      "when": "Sat Dec 5, 11am–4pm",
+      "season": "Dec 5, 2026",
+      "setting": "Outdoor, umbrella only",
+      "boothFee": "8x6 $150. Non-refundable.",
+      "applicationFee": null,
+      "deadline": null,
+      "status": "Accepting applications on Nov 11.",
+      "requirements": [
+        "Umbrella-only market: no canopies or tents. A neutral-color patio umbrella (7.5 ft max for 8x6) is required.",
+        "Floor-length or fitted table coverings in soft solid colors.",
+        "Booth fees are non-refundable and non-creditable. A no-show also adds a fee equal to the booth fee.",
+        "Organizer states a $25 cleanup fee and a $50 fee for not checking in."
+      ],
+      "confirmationNotes": [
+        "Deadline is not published."
+      ],
+      "verification": "verified",
+      "website": "https://apply.themakershivemarket.com/application/desert-ridge-marketplace/12052026",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "holiday-hotties-market",
+      "name": "Holiday Hotties Market",
+      "shortName": "Holiday Hotties",
+      "city": "Phoenix",
+      "address": "The Boho Space, 3201 N 16th St, Phoenix 85016",
+      "lat": 33.4852,
+      "lng": -112.0474,
+      "pinPrecision": "place",
+      "when": "Sun Dec 20, 11am–6pm",
+      "season": "Dec 20, 2026",
+      "setting": null,
+      "boothFee": "10x10 (includes a 6 ft table) $110. 6 ft table $90. 4 ft table $70. Non-refundable.",
+      "applicationFee": null,
+      "deadline": "Not published. The organizer says applicants hear back by Dec 6.",
+      "status": "Application form is open on the organizer's site. A free scholarship table is also offered to one emerging artist.",
+      "requirements": [
+        "Indigenous-led, BIPOC-centered market. Applications are open to BIPOC makers and entrepreneurs.",
+        "Payment is due within 72 hours of acceptance.",
+        "Setup begins at 8am."
+      ],
+      "confirmationNotes": [
+        "Deadline is not published."
+      ],
+      "verification": "verified",
+      "website": "https://shynatives.com/pages/shy-market",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "made-with-love-merry-and-bright",
+      "name": "Made With Love Market, Merry and Bright",
+      "shortName": "MWL Merry & Bright",
+      "city": "Gilbert",
+      "address": "Gilbert Civic Center, Gilbert",
+      "lat": 33.3315,
+      "lng": -111.7888,
+      "pinPrecision": "place",
+      "when": "Sat Dec 12, 5pm–9pm, and Sun Dec 13, 9am–2pm",
+      "season": "Dec 12–13, 2026",
+      "setting": null,
+      "boothFee": null,
+      "applicationFee": "$40, non-refundable, for new vendors",
+      "deadline": null,
+      "status": "Applications always open. Reviews happen on the 4th Thursday of each month (Nov 26). Booth price is shared in the approval email.",
+      "requirements": [
+        "No refunds or date exchanges, no booth sharing, no cannabis products.",
+        "Coffee, lemonade, permanent jewelry, and dirty soda are sold out.",
+        "The organizer says payment is taken only on its own website, and only from approved vendors."
+      ],
+      "confirmationNotes": [
+        "Booth price is not published. Season 9 uses tiered pricing that went up $25 on Aug 1. Confirm the price and space with the organizer."
+      ],
+      "verification": "confirm",
+      "website": "https://www.madewithloveaz.com/apply",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "made-in-az-goodyear-christmas",
+      "name": "Made in Arizona Market: Goodyear Christmas Market",
+      "shortName": "Goodyear Christmas Mkt",
+      "city": "Goodyear",
+      "address": "Palm Valley Golf Club, 2211 N Litchfield Rd, Goodyear 85395",
+      "lat": 33.4697,
+      "lng": -112.358,
+      "pinPrecision": "place",
+      "when": "Sat–Sun Nov 28–29, 10am–3pm",
+      "season": "Nov 28–29, 2026",
+      "setting": "Indoor and outdoor",
+      "boothFee": "One day: indoor 6x4 table $100, indoor 10x5 $150, outdoor 10x10 $75 (Sunday only, Saturday outdoor sold out). Both days: indoor 6x4 $200, indoor 10x5 $300.",
+      "applicationFee": null,
+      "deadline": null,
+      "status": "Spots for sale on the organizer's site on Nov 11. Saturday outdoor is sold out.",
+      "requirements": [
+        "Not juried. Open to all Arizona makers.",
+        "Outdoor booths need a white, cream, or custom branded canopy with weights.",
+        "Bring your own tables and chairs. Limited electricity for $25.",
+        "No refunds. Date moves cost $25. $50 fee for leaving early. No booth sharing."
+      ],
+      "confirmationNotes": [
+        "The listing describes an outdoor both-days option for $150, but it was not offered at checkout because Saturday outdoor is sold out."
+      ],
+      "verification": "verified",
+      "website": "https://madeinarizonamarket.com/products/be-a-vendor-at-the-sunday-indoor-market-on-july-5th-2026-for-the-made-in-arizona-market-at-the-palm-valley-golf-club-goodyear-copy",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "made-in-az-sleigh-girl",
+      "name": "Made in Arizona Market: Goodyear Sleigh Girl Market",
+      "shortName": "Sleigh Girl Market",
+      "city": "Goodyear",
+      "address": "Goodyear High School, 17300 W Van Buren St, Goodyear 85338",
+      "lat": 33.4536,
+      "lng": -112.4307,
+      "pinPrecision": "place",
+      "when": "Sun Dec 6, 10am–2pm",
+      "season": "Dec 6, 2026",
+      "setting": "Outdoor",
+      "boothFee": "10x10 booth or food truck $75",
+      "applicationFee": null,
+      "deadline": null,
+      "status": "Spots for sale on the organizer's site on Nov 11.",
+      "requirements": [
+        "Not juried. Open to all Arizona makers.",
+        "White, cream, or custom branded canopy with weights. No electricity.",
+        "No refunds. Date moves cost $25. $50 fee for leaving early. No booth sharing."
+      ],
+      "confirmationNotes": [
+        "Deadline is not published."
+      ],
+      "verification": "verified",
+      "website": "https://madeinarizonamarket.com/products/be-a-vendor-at-our-goodyears-market-on-december-6-2026-for-the-made-in-arizona-market-at-the-goodyear-high-school-copy-copy-copy",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "downtown-mesa-sunset-market",
+      "name": "Downtown Mesa Sunset Market",
+      "shortName": "Mesa Sunset Market",
+      "city": "Mesa",
+      "address": "Macdonald and Main St, Downtown Mesa",
+      "lat": 33.4159,
+      "lng": -111.8333,
+      "pinPrecision": "approximate",
+      "when": "Second Fridays 5pm–9pm. December date: Fri Dec 11.",
+      "season": "Monthly, Oct 2026–May 2027",
+      "setting": "Outdoor, evening",
+      "boothFee": null,
+      "applicationFee": null,
+      "deadline": null,
+      "status": "Vendor application open on the Downtown Mesa Association's site. Only accepted vendors are notified.",
+      "requirements": [
+        "Two forms: a general vendor form, then a market vendor or food/drink form.",
+        "TPT number required. Power is $25 extra, bring your own extension cords.",
+        "Accepted vendors get a contract and an invoice."
+      ],
+      "confirmationNotes": [
+        "Booth fee is not published.",
+        "Visit Mesa lists a Holiday Sunset Market on Sat Dec 12, 5–8pm, but the organizer's page and form say Fri Dec 11, 5–9pm. Confirm the date with the organizer."
+      ],
+      "verification": "confirm",
+      "website": "https://downtownmesa.com/events/sunset-market",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "slope-holiday-market",
+      "name": "Slope Holiday Market + Parade",
+      "shortName": "Slope Holiday Market",
+      "city": "Phoenix",
+      "address": "Hatcher Rd between Central Ave and 7th Ave, Sunnyslope, Phoenix",
+      "lat": 33.5705,
+      "lng": -112.0785,
+      "pinPrecision": "approximate",
+      "when": "Sat Dec 12, 2pm–6pm",
+      "season": "Dec 12, 2026",
+      "setting": "Outdoor, street market",
+      "boothFee": "$100 for a 10x10 vendor booth. $150 for food trucks.",
+      "applicationFee": null,
+      "deadline": null,
+      "status": "Applications open. At or near capacity for beverage vendors, baked goods, and food trucks, which may be waitlisted.",
+      "requirements": [
+        "Bring your own tent, tables, and chair. The organizer may rent them for an extra fee.",
+        "No electric outlets. Bring battery lights.",
+        "Vendor check-in TBD, likely 11am–1pm."
+      ],
+      "confirmationNotes": [
+        "Deadline is not published."
+      ],
+      "verification": "verified",
+      "website": "https://www.slopeholidaymarket.org/vendors",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "once-upon-a-market",
+      "name": "Once Upon A Market",
+      "shortName": "Once Upon A Market",
+      "city": "Scottsdale",
+      "address": "WestWorld of Scottsdale, North Hall, Scottsdale",
+      "lat": 33.633,
+      "lng": -111.8823,
+      "pinPrecision": "place",
+      "when": "Sat Nov 28, 9am–4pm",
+      "season": "Nov 28, 2026",
+      "setting": "Indoor, climate controlled",
+      "boothFee": "Single booth $125. Double booth $250. Non-refundable.",
+      "applicationFee": null,
+      "deadline": "Nov 13, 11:59pm Arizona time",
+      "status": "Open on Nov 11. Closes Nov 13.",
+      "requirements": [
+        "Themed market: at least 85% Disney, Star Wars, Marvel, Harry Potter, or Lord of the Rings merchandise.",
+        "Indoor venue: no pop-up tents. Bring your own tables, chairs, and racks.",
+        "Payment due within 1 week of acceptance."
+      ],
+      "confirmationNotes": [
+        "Electricity is a question on the form, but its price is not published."
+      ],
+      "verification": "verified",
+      "website": "https://www.eventeny.com/events/vendor/?id=54115",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "az-feastivals-mesa-merry-mainstreet",
+      "name": "AZ Feastivals: Mesa Feastival Merry Mainstreet",
+      "shortName": "Merry Mainstreet",
+      "city": "Mesa",
+      "address": "526 E Main St, Mesa 85203",
+      "lat": 33.4151,
+      "lng": -111.82,
+      "pinPrecision": "place",
+      "when": "4pm–9pm on Nov 27, Nov 28, Dec 2, 4, 5, 9, 11, 12, 13, 16, 18, 19, and 23",
+      "season": "Nov 27–Dec 23, 2026",
+      "setting": "Outdoor, evening",
+      "boothFee": "Boutique vendor 10x10 $50. Non-refundable.",
+      "applicationFee": null,
+      "deadline": "Rolling",
+      "status": "Boutique vendor application open on Nov 11.",
+      "requirements": [
+        "Boutique category: retail, handmade, boutique, or prepackaged food and drink. No on-site food prep.",
+        "Arizona TPT license number and a certificate of insurance are asked on the form."
+      ],
+      "confirmationNotes": [
+        "Whether $50 is per event night is not stated. Confirm with the organizer."
+      ],
+      "verification": "verified",
+      "website": "https://www.eventeny.com/events/vendor/?id=51089",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "az-feastivals-superstition-sunset",
+      "name": "AZ Feastivals: Superstition Sunset Market",
+      "shortName": "Superstition Sunset",
+      "city": "Mesa",
+      "address": "Superstition Farm Markets, 3440 S Hawes Rd, Mesa 85212",
+      "lat": 33.3529,
+      "lng": -111.6532,
+      "pinPrecision": "place",
+      "when": "Tuesdays 4pm–8pm: Nov 24, Dec 1, 8, 15, 22, and 29",
+      "season": "Weekly Tuesdays",
+      "setting": "Outdoor, evening",
+      "boothFee": "Boutique vendor 10x10 $50. Non-refundable.",
+      "applicationFee": null,
+      "deadline": "Rolling",
+      "status": "Boutique vendor application open on Nov 11.",
+      "requirements": [
+        "Boutique category: retail, handmade, boutique, or prepackaged food and drink. No on-site food prep.",
+        "Arizona TPT license number and a certificate of insurance are asked on the form."
+      ],
+      "confirmationNotes": [
+        "Whether $50 is per event night is not stated. Confirm with the organizer."
+      ],
+      "verification": "verified",
+      "website": "https://www.eventeny.com/events/vendor/?id=51089",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "ps-i-love-az-holiday-market",
+      "name": "PS I Love AZ Holiday Market",
+      "shortName": "PSILAZ Holiday Market",
+      "city": "Mesa",
+      "address": "Arizona Athletic Grounds, Fieldhouse A, 6321 S Ellsworth Rd, Mesa 85212",
+      "lat": 33.3002,
+      "lng": -111.6288,
+      "pinPrecision": "place",
+      "when": "Fri–Sat Nov 27–28, 10am–4pm",
+      "season": "Nov 27–28, 2026",
+      "setting": "Indoor",
+      "boothFee": "Shopping vendors: 10x10 $300, 10x20 $450 (half due to book). Food trucks: 15% of sales plus a $50 deposit. Non-refundable, non-transferable.",
+      "applicationFee": null,
+      "deadline": null,
+      "status": "Still listed on the organizer's application form, but the form says the remainder was due Oct 27.",
+      "requirements": [
+        "Both days required.",
+        "Only approved vendors hear back.",
+        "Payment link is sent after approval. Unpaid approvals are voided after a week."
+      ],
+      "confirmationNotes": [
+        "The remainder due date (Oct 27) has passed. Ask the organizer whether spaces are left before you apply."
+      ],
+      "verification": "confirm",
+      "website": "https://www.psiloveaz.com/vendor-application",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "ps-i-love-az-candy-cane-lane",
+      "name": "Candy Cane Lane (PS I Love AZ)",
+      "shortName": "Candy Cane Lane",
+      "city": "Peoria",
+      "address": "Peoria Sports Complex, 16101 N 83rd Ave, Peoria 85382",
+      "lat": 33.632,
+      "lng": -112.2339,
+      "pinPrecision": "place",
+      "when": "Fri–Sat Dec 11–12, 4pm–10pm",
+      "season": "Dec 11–12, 2026",
+      "setting": "Outdoor, evening",
+      "boothFee": "Shopping vendors: 10x10 $300, 10x20 $450 (half due to book). Food trucks: 15% of sales plus a $50 deposit. Non-refundable, non-transferable.",
+      "applicationFee": null,
+      "deadline": null,
+      "status": "On the organizer's application form on Nov 11. The form says the remainder is due Nov 11.",
+      "requirements": [
+        "Both days required.",
+        "Only approved vendors hear back.",
+        "Payment link is sent after approval. Unpaid approvals are voided after a week."
+      ],
+      "confirmationNotes": [
+        "The remainder due date is Nov 11. Ask the organizer whether spaces are left before you apply."
+      ],
+      "verification": "confirm",
+      "website": "https://www.psiloveaz.com/vendor-application",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "ps-i-love-az-brews-with-the-bravest",
+      "name": "Brews With The Bravest (PS I Love AZ)",
+      "shortName": "Brews With The Bravest",
+      "city": "Surprise",
+      "address": "Mark Coronado Park, 15960 N Bullard Ave, Surprise 85374",
+      "lat": 33.6334,
+      "lng": -112.3769,
+      "pinPrecision": "place",
+      "when": "Sat Dec 12, 4pm–10pm",
+      "season": "Dec 12, 2026",
+      "setting": "Outdoor, evening",
+      "boothFee": "Shopping vendors: 10x10 $200, 10x20 $300 (half due to book). Food trucks: 15% of sales plus a $50 deposit. Non-refundable, non-transferable.",
+      "applicationFee": null,
+      "deadline": null,
+      "status": "On the organizer's application form on Nov 11. The form says the remainder is due Nov 12.",
+      "requirements": [
+        "Only approved vendors hear back.",
+        "Payment link is sent after approval. Unpaid approvals are voided after a week."
+      ],
+      "confirmationNotes": [
+        "The remainder due date is Nov 12. Ask the organizer whether spaces are left. The organizer's schedule page still says info is coming soon."
+      ],
+      "verification": "confirm",
+      "website": "https://www.psiloveaz.com/vendor-application",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "christmas-at-the-farm-dh-farms",
+      "name": "Christmas at the Farm (DH Farms)",
+      "shortName": "Christmas at the Farm",
+      "city": "Phoenix",
+      "address": "DH Farms, 2209 N 99th Ave, Phoenix 85037",
+      "lat": 33.4722,
+      "lng": -112.2722,
+      "pinPrecision": "place",
+      "when": "5pm–10pm, Wednesdays through Sundays from Thu Nov 26 to Sun Dec 20, then nightly Dec 21–24, plus Dec 26–27",
+      "season": "Nov 26–Dec 27, 2026",
+      "setting": "Outdoor, evening",
+      "boothFee": "Shopping village and hot food tents: 10% of sales Wednesday and Thursday, 20% of sales Friday through Sunday.",
+      "applicationFee": null,
+      "deadline": null,
+      "status": "Booking form open on Nov 11. If you don't hear back, you are not approved and go on the waitlist.",
+      "requirements": [
+        "$50 cancellation fee for any approved date you cancel. $50 no-show fee.",
+        "Random weekly sales-report checks. Wrong or missing reports mean removal from all events."
+      ],
+      "confirmationNotes": [
+        "Weekday percentage rules for the Dec 21–24 dates are not spelled out. Confirm with the organizer."
+      ],
+      "verification": "verified",
+      "website": "https://www.jotform.com/261635723672057",
+      "lastReviewedAt": "2026-11-11"
+    },
+    {
+      "id": "desert-west-market",
+      "name": "Desert West Market (PS I Love AZ)",
+      "shortName": "Desert West Market",
+      "city": "Avondale",
+      "address": "Estrella Mountain Community College, 3000 N Dysart Rd, Avondale 85392",
+      "lat": 33.4819,
+      "lng": -112.3485,
+      "pinPrecision": "place",
+      "when": "Every Saturday 9am–1pm, October–April. Specialty dates: Small Business Saturday Nov 28 and Christmas Markets Dec 5, 12, and 19.",
+      "season": "Weekly, Oct 2026–Apr 2027",
+      "setting": "Outdoor",
+      "boothFee": "10% of sales, $20 minimum (food trucks, hot food tents, and shopping vendors). Information booth $125.",
+      "applicationFee": "$50 a year, paid after approval",
+      "deadline": "Rolling",
+      "status": "Scheduling form open on Nov 11.",
+      "requirements": [
+        "Cancellation limits with $20–$50 fees. Going over the limit means removal from all Desert West and PS I Love AZ events.",
+        "$50 fee for packing up early or a no-show.",
+        "Random weekly sales-report checks."
+      ],
+      "confirmationNotes": [
+        "Space by category is not published."
+      ],
+      "verification": "verified",
+      "website": "https://form.jotform.com/241145818088057",
+      "lastReviewedAt": "2026-11-11"
+    }
+  ]
+}
