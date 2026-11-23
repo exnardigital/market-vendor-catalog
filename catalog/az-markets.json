@@ -1,119 +1,8 @@
 {
-  "catalogVersion": "2026-11-11",
+  "catalogVersion": "2026-11-23",
   "lastReviewedAt": "2026-11-11",
   "reviewedBy": "AZ Vendor Scout",
   "markets": [
-    {
-      "id": "phoenix-pizza-festival",
-      "name": "Phoenix Pizza Festival",
-      "shortName": "Pizza Festival",
-      "city": "Phoenix",
-      "address": "Margaret T. Hance Park (east side), 1202 N 3rd St, Phoenix",
-      "lat": 33.4607,
-      "lng": -112.0694,
-      "pinPrecision": "place",
-      "when": "Sat Nov 14, 11am–6pm, and Sun Nov 15, 11am–4pm",
-      "season": "Nov 14–15, 2026",
-      "setting": null,
-      "boothFee": "10x10 $500, 10x20 $750 for both days. Power $150.",
-      "applicationFee": null,
-      "deadline": "Oct 31, 2026, 12:00 am (GMT-06:00) Mountain Time. That is 11:00pm Oct 30 in Arizona.",
-      "status": "Deadline was published as Oct 31, 2026",
-      "requirements": [
-        "Categories include packaged non-perishable food. No beverage sales or sampling.",
-        "Organizer states a $1M liability policy naming PHX Fest, LLC.",
-        "Organizer states a City of Phoenix TPT."
-      ],
-      "confirmationNotes": [
-        "Only packaged non-perishable food is a listed category. Whether a cottage baker qualifies is a question for the organizer."
-      ],
-      "verification": "verified",
-      "website": "https://www.eventeny.com/events/vendor/?id=47454",
-      "lastReviewedAt": "2026-10-21"
-    },
-    {
-      "id": "sweet-to-the-soul",
-      "name": "Sweet to the Soul Fall Market",
-      "shortName": "Sweet to the Soul",
-      "city": "Peoria",
-      "address": "Peoria Sports Complex, Peoria",
-      "lat": 33.629,
-      "lng": -112.237,
-      "pinPrecision": "city",
-      "when": "Sat Nov 14. The page lists both 9am–2pm and 9am–3pm.",
-      "season": "Nov 14, 2026",
-      "setting": null,
-      "boothFee": "10x10 $95 or $110. Both 10x20 sizes were listed as sold out. Optional swag bag $20.",
-      "applicationFee": null,
-      "deadline": "Oct 31, 11:59pm Arizona time",
-      "status": "Deadline was published as Oct 31, 2026",
-      "requirements": [
-        "Organizer states the fee is non-refundable.",
-        "Organizer states Peoria on TPT.",
-        "Organizer states weekly social posts from October.",
-        "The form asks edible-item sellers for a food permit type and number. What applies to a product is a question for the organizer and Maricopa County."
-      ],
-      "confirmationNotes": [
-        "Confirm the end time with the organizer. The header says 9am–2pm and the description says 9am–3pm."
-      ],
-      "verification": "confirm",
-      "website": "https://www.eventeny.com/events/vendor/?id=47514",
-      "lastReviewedAt": "2026-10-21"
-    },
-    {
-      "id": "merchantile-grateful-gathering",
-      "name": "Merchantile Market",
-      "shortName": "Merchantile",
-      "city": "Scottsdale",
-      "address": "Scottsdale Civic Center, 3939 N Drinkwater Blvd, Scottsdale",
-      "lat": 33.4942,
-      "lng": -111.9258,
-      "pinPrecision": "place",
-      "when": "Sat Nov 21, 10am–5pm",
-      "season": "Nov 21, 2026",
-      "setting": null,
-      "boothFee": "10x10 $300. Optional booth-selection fee $50–$150. 6x4 was listed as sold out.",
-      "applicationFee": "$10",
-      "deadline": "Oct 31, 11:59pm Arizona time",
-      "status": "Sold out in all categories, per the organizer's vendors page on Nov 11.",
-      "requirements": [
-        "Baked goods is a listed category.",
-        "The application waitlists dogs and pets, jewelry, and pottery and ceramics.",
-        "Organizer states Scottsdale on TPT.",
-        "Organizer states 40 lb per canopy leg."
-      ],
-      "confirmationNotes": [],
-      "verification": "confirm",
-      "website": "https://www.eventeny.com/events/vendor/?id=49119",
-      "lastReviewedAt": "2026-11-11"
-    },
-    {
-      "id": "queer-holiday-market",
-      "name": "4th Annual Queer Holiday Market",
-      "shortName": "Queer Holiday Market",
-      "city": "Phoenix",
-      "address": "Chateau Luxe, 1175 E Lone Cactus Dr, Phoenix 85024",
-      "lat": 33.674,
-      "lng": -112.05,
-      "pinPrecision": "city",
-      "when": "Sun Nov 22, 10am–4pm",
-      "season": "Nov 22, 2026",
-      "setting": null,
-      "boothFee": "Retailer or artist: 8x8 $250, 10x10 $300. Listed member prices: $50 and $75. Electricity $25.",
-      "applicationFee": null,
-      "deadline": "Nov 1, 2026. One listing says 11pm.",
-      "status": "Vendor applications closed Nov 1.",
-      "requirements": [
-        "Organizer states vendors must register for a free Verizon Small Business Digital Ready program.",
-        "Organizer states a partial refund if you cancel 30 or more days out."
-      ],
-      "confirmationNotes": [
-        "Some listing text gives the address as 175 E Lone Cactus Dr. This card uses 1175 E Lone Cactus Dr, from the chamber page. Confirm the door with the organizer."
-      ],
-      "verification": "confirm",
-      "website": "https://www.eventeny.com/events/4th-annual-queer-holiday-market-32265/",
-      "lastReviewedAt": "2026-11-11"
-    },
     {
       "id": "2nd-sundays-on-mill",
       "name": "2nd Sundays on Mill",
@@ -139,32 +28,6 @@
       ],
       "verification": "confirm",
       "website": "https://www.downtowntempe.com/events/be-a-vendor",
-      "lastReviewedAt": "2026-11-11"
-    },
-    {
-      "id": "mission-coffee-craft-fair",
-      "name": "Craft Fair at Mission Coffee & Tea",
-      "shortName": "Mission Coffee",
-      "city": "Chandler",
-      "address": "2410 S Gilbert Rd #C7, Chandler",
-      "lat": 33.275,
-      "lng": -111.789,
-      "pinPrecision": "city",
-      "when": "Fri–Sat Nov 20–21, 9am–4pm",
-      "season": "Nov 20–21, 2026",
-      "setting": null,
-      "boothFee": "$50 for a 5 by 2 foot table and a chair, both days",
-      "applicationFee": null,
-      "deadline": null,
-      "status": "Deadline was not published. Spaces left were not published.",
-      "requirements": [
-        "Organizer states no refunds."
-      ],
-      "confirmationNotes": [
-        "Deadline and spaces left are not published. Confirm with the organizer. Refunds: none."
-      ],
-      "verification": "confirm",
-      "website": "https://www.eventbrite.com/e/craft-fair-vendor-application-2026-tickets-1995038579095",
       "lastReviewedAt": "2026-11-11"
     },
     {
